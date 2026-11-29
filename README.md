@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="mintybsd(1).png" alt="MintBSD Logo" width="200">
+</p>
 MintBSD is an experimental FreeBSD-based desktop distribution with Habak
 branding, a GTK3 installer, desktop setup tools, and a dedicated installation
 session. This source snapshot is intended for GitHub hosting, code review,
